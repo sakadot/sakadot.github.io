@@ -1,0 +1,22 @@
+:root{--bg:#f4f6f8;--card:#fff;--ink:#22303c;--dim:#566675;--link:#1f5f8b;--line:#d9e0e6}
+.keronome{--bg:#121c45;--card:#1b2a5e;--ink:#dfe6fb;--dim:#a9b8e6;--link:#ffc858;--line:#33478a}
+.kakomu{--bg:#dceff1;--card:#fff;--ink:#23454d;--dim:#4c6b73;--link:#a8344a;--line:#c3dfe2}
+.nizukuri{--bg:#fbf3e3;--card:#fffaf0;--ink:#40301f;--dim:#6f5b45;--link:#8a4b12;--line:#e6d5b8}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.85 "Hiragino Sans","Noto Sans JP",system-ui,sans-serif;overflow-wrap:anywhere}
+main{max-width:42em;margin:0 auto;padding:28px 20px 48px}
+header{display:flex;align-items:center;gap:16px;margin-bottom:20px}
+header img{width:64px;height:64px;border-radius:14px}
+header p{margin:0;color:var(--dim);font-size:15px}
+h1{font-size:23px;line-height:1.4;margin:0}
+h2{font-size:18px;line-height:1.5;margin:32px 0 6px}
+p,ul{margin:0 0 12px}ul{padding-left:1.4em}
+a{color:var(--link)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px}
+.mail{font-size:18px;font-weight:600}
+.game{display:flex;gap:16px;margin-top:16px}
+.game img{width:72px;height:72px;border-radius:16px;flex:none}
+.game h2{margin:0}.game p{margin:0 0 6px}
+.game a{display:inline-block;padding:6px 14px 6px 0}
+footer{margin-top:40px;padding-top:16px;border-top:1px solid var(--line);font-size:14px;color:var(--dim)}
+footer a{display:inline-block;padding:6px 14px 6px 0}
