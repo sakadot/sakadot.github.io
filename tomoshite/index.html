@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>暁灯路（あかつきとうろ）｜指で灯りを引く美少女タワーディフェンスRPG</title>
+<meta name="description" content="指で灯りを引いて、霧の夜を守る。第5夜まで無料。ガチャもスタミナもない、章ごとに買い切りのiPhone向けタワーディフェンス。">
+<meta property="og:title" content="暁灯路（あかつきとうろ）">
+<meta property="og:description" content="指で灯りを引いて、霧の夜を守る。第5夜まで無料、ガチャなしのタワーディフェンス。">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://sakadot.github.io/tomoshite/">
+<meta property="og:image" content="https://sakadot.github.io/tomoshite/img/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<style>
+@font-face{font-family:M;src:url(img/m.woff2);font-display:swap}
+@font-face{font-family:Z;src:url(img/z.woff2);font-display:swap}
+*{box-sizing:border-box;margin:0}
+:root{--deep:#0E1329;--night:#1E2547;--mid:#2F3A66;--pale:#B4BBD0;--paper:#EADFC6;--light:#FFC56B;--gap:clamp(20px,5vw,48px)}
+html{background:var(--deep)}
+body{color:var(--paper);font:16px/1.9 Z,"Hiragino Sans",sans-serif;overflow-x:hidden}
+h1,h2,h3,.lead{font-family:M,"Hiragino Mincho ProN",serif;font-weight:400;text-wrap:balance}
+h2{font-size:clamp(28px,6vw,44px);line-height:1.4}
+h2 em{font-style:normal;display:inline-block;color:var(--light)}
+a{color:var(--light)}
+a:focus-visible{outline:3px solid var(--light);outline-offset:4px}
+.w{max-width:1080px;margin:0 auto;padding:0 var(--gap)}
+
+.hero{position:relative;min-height:min(100svh,860px);display:flex;align-items:flex-end;overflow:hidden;background:var(--deep) url(img/machi.jpg) center 30%/cover}
+.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(#0E132940,#0E132900 35%,#0E1329e6 78%,#0E1329)}
+.hero .hito{position:absolute;z-index:1;right:max(-20px,calc(50vw - 560px));bottom:-34%;height:125%;filter:drop-shadow(0 0 40px #ffc56b66)}
+.hero .w{position:relative;z-index:2;width:100%;padding-bottom:40px}
+h1 img{display:block;width:min(560px,86vw);height:auto;margin-left:-14px}
+.lead{font-size:clamp(20px,4.6vw,30px);line-height:1.6;margin:8px 0 20px;text-shadow:0 2px 16px var(--deep)}
+.cta{display:inline-flex;align-items:center;min-height:52px;padding:0 26px;border-radius:9px;font-size:17px;text-decoration:none;background:var(--light);color:var(--deep)}
+.cta:not([href]){background:#0E1329cc;color:var(--light);border:1px solid var(--light)}
+.fine{color:var(--pale);font-size:14px;margin-top:12px}
+
+.asobi{display:grid;gap:72px;padding-top:56px}
+.te{display:grid;gap:24px;align-items:center}
+.te img{display:block;width:min(480px,100%);height:auto;margin:auto;border-radius:14px;border:2px solid #b08a4c}
+.te p{max-width:30em;margin-top:14px}
+.hitobito{padding-top:110px}
+.yonin{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:36px 16px;margin-top:32px}
+.yonin li{list-style:none}
+.yonin,.kau ul{padding:0}
+.yonin div{height:clamp(230px,56vw,340px);overflow:hidden;background:radial-gradient(closest-side at 50% 60%,#ffc56b3d,#ffc56b00)}
+.yonin img{display:block;height:165%;width:auto;max-width:none;margin:auto;position:relative;left:50%;transform:translateX(-50%)}
+.yonin h3{font-size:21px;border-top:2px solid var(--light);padding-top:10px;line-height:1.5}
+.yonin small{display:block;color:var(--pale);font:14px/1.7 Z,sans-serif}
+.yonin p{font-size:15px;line-height:1.75;margin-top:6px}
+
+.kau{margin-top:110px;background:var(--night);padding:72px 0}
+table{width:100%;border-collapse:collapse;margin:24px 0 16px}
+th,td{text-align:left;font-weight:400;padding:14px 8px 14px 0;border-bottom:1px solid var(--mid);vertical-align:top}
+td:last-child{text-align:right;white-space:nowrap;color:var(--light);font-size:18px;padding-right:0}
+.kau li{margin:0 0 4px 1.2em}
+footer{padding:48px 0 64px;color:var(--pale);font-size:14px}
+footer a{display:inline-block;padding:10px 18px 10px 0;color:var(--pale)}
+@media(min-width:760px){
+ .te{grid-template-columns:1fr 1fr;gap:64px}.te:nth-child(even) img{order:2}
+ .yonin{grid-template-columns:repeat(4,minmax(0,1fr))}
+}
+@media(max-width:759px){
+ .hero{min-height:min(88svh,700px)}
+ .hero .hito{height:112%;top:16px;bottom:auto;right:auto;left:50%;transform:translateX(-50%);max-width:none;width:auto}
+ .hero:after{z-index:1;background:linear-gradient(#0E132900 38%,#0E1329d9 56%,#0E1329 88%)}
+ .hero .w{padding-bottom:28px}
+}
+</style>
+</head>
+<body>
+<header class="hero">
+<img class="hito" src="img/tsuzuri.webp" alt="角灯を持って笑う、灯台守の見習い つづり" width="700" height="1050">
+<div class="w">
+<h1><img src="img/logo.webp" alt="暁灯路" width="1120" height="502"></h1>
+<p class="lead">指で灯りを引いて、<br>霧の夜を守る。</p>
+<a class="cta" id="cta">App Storeで配信準備中</a>
+<p class="fine">iPhone向け　第5夜まで無料　ガチャなし</p>
+</div>
+</header>
+
+<main>
+<section class="w asobi">
+<div class="te"><img src="img/1.webp" alt="金色の灯りの線を、指で引いている戦闘画面" width="880" height="973" loading="lazy">
+<div><h2>暗い町に、<em>灯り</em>を引く。</h2><p>町を守る大きな灯りから、指でなぞって道に光をのばします。引いた灯りが仲間に届くと、仲間は強くなります。</p></div></div>
+<div class="te"><img src="img/2.webp" alt="金色の線で囲まれた明るいマスで、いろはが敵を狙う戦闘画面" width="880" height="973" loading="lazy">
+<div><h2>戦えるのは、<em>照らした所</em>だけ。</h2><p>敵を狙えるのは明るいマスだけです。近くを守るか、遠くへのばすか。1回の戦いは数分、縦持ちで遊べます。</p></div></div>
+<div class="te"><img src="img/4a.webp" alt="明かりの落ちた大きな街の戦闘画面" width="880" height="976" loading="lazy">
+<div><h2>35夜、<em>町が変わる</em>。</h2><p>鏡で光が曲がる坂の町。灯籠が川を流れる祭りの町。明かりが順に消えていく大きな街。盤面は35枚、すべて違います。</p><p class="fine">画面は第26夜。第6夜から先は、章の購入が必要です。</p></div></div>
+</section>
+
+<section class="w hitobito">
+<h2>夜に働く人たちが、<br><em>仲間</em>になる。</h2>
+<ul class="yonin">
+<li><div><img src="img/tsuzuri.webp" alt="" loading="lazy"></div><h3>汐見つづり<small>灯台守の見習い</small></h3><p>「灯りが横へ跳ねます！ 図にしますね」</p></li>
+<li><div><img src="img/iroha.webp" alt="" loading="lazy"></div><h3>的場いろは<small>射的屋</small></h3><p>「……今夜だけ。いい？ 今夜だけだからね」</p></li>
+<li><div><img src="img/hiyori.webp" alt="" loading="lazy"></div><h3>麦倉ひより<small>パン職人</small></h3><p>「硝子の町なら、大きい窯があるよね」</p></li>
+<li><div><img src="img/mitori.webp" alt="" loading="lazy"></div><h3>静谷みとり<small>看護師</small></h3><p>「脈が速い。まぶたが重い。……座って」</p></li>
+</ul>
+<p class="fine">この4人とは、無料の第5夜までに会えます。章を買うと、さらに9人が加わります。</p>
+</section>
+
+<section class="kau"><div class="w">
+<h2>買うのは、<em>続きの章</em>だけ。</h2>
+<table>
+<tr><th>第1〜5夜</th><td>無料</td></tr>
+<tr><th>第1章　硝子坂<br><span class="fine">第6〜15夜、仲間3人</span></th><td>480円</td></tr>
+<tr><th>第2章　千提灯<br><span class="fine">第16〜25夜、仲間3人</span></th><td>980円</td></tr>
+<tr><th>第3章　アケズ<br><span class="fine">第26〜35夜、仲間3人</span></th><td>980円</td></tr>
+<tr><th>3章一括パック<br><span class="fine">第6〜35夜、仲間9人。1章も買っていない時だけ買えます</span></th><td>1,980円</td></tr>
+</table>
+<ul><li>一度買えば、ずっと遊べます。月ごとの支払いはありません。</li><li>ガチャとスタミナはありません。</li><li>章は順番に買えます。買う前に、中身をすべて確かめられます。</li></ul>
+<p class="fine">価格は税込みです。</p>
+</div></section>
+</main>
+
+<footer class="w"><a href="/tomoshite/support/">サポート</a><a href="/tomoshite/privacy/">プライバシーポリシー</a><a href="/tomoshite/commerce/">特定商取引法に基づく表記</a><p>&copy; 2026 sakadot</p></footer>
+<script>
+// 公開の段階。"soon"：準備中、"out"：配信中
+const STATE = "soon";
+const cta = document.getElementById("cta");
+if (STATE === "out") {
+  cta.href = "https://apps.apple.com/jp/app/id6852643786";
+  cta.textContent = "App Storeで無料で始める";
+}
+</script>
+</body>
+</html>
