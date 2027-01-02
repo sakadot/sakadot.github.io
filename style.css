@@ -2,7 +2,6 @@
 .keronome{--bg:#121c45;--card:#1b2a5e;--ink:#dfe6fb;--dim:#a9b8e6;--link:#ffc858;--line:#33478a}
 .kakomu{--bg:#dceff1;--card:#fff;--ink:#23454d;--dim:#4c6b73;--link:#a8344a;--line:#c3dfe2}
 .nizukuri{--bg:#fbf3e3;--card:#fffaf0;--ink:#40301f;--dim:#6f5b45;--link:#8a4b12;--line:#e6d5b8}
-.driveform{--bg:#f3f5f7;--card:#fff;--ink:#1b2426;--dim:#56636a;--link:#0a665f;--line:#d5dcdf}
 .shudenlight{--bg:#171d33;--card:#2f3a58;--ink:#fff6e3;--dim:#b9c1d6;--link:#ffd766;--line:#4a5878}
 *{box-sizing:border-box}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.85 "Hiragino Sans","Noto Sans JP",system-ui,sans-serif;overflow-wrap:anywhere}
